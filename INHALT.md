@@ -1,7 +1,7 @@
 # Inhalt
 
 - [Überschrift](weitere/Überschrift.md)
-- [Inhaltsverzeichnis](weitere/Inhaltsverzeichnis.md)
+- [Inhaltsverzeichnis Artikel 1 (Verfassungsbestimmung)](weitere/Inhaltsverzeichnis.md)
 - [§ 1. · Artikel 1 (Verfassungsbestimmung) Grundrecht auf Datenschutz](paragraf-001.md)
 - [§ 2. · Zuständigkeit](paragraf-002.md)
 - [§ 3. · Räumlicher Anwendungsbereich](paragraf-003.md)
@@ -10,7 +10,7 @@
 - [§ 6. · 2. Abschnitt Verwendung von Daten Grundsätze](paragraf-006.md)
 - [§ 7. · Zulässigkeit der Verwendung von Daten](paragraf-007.md)
 - [§ 8. · Schutzwürdige Geheimhaltungsinteressen bei Verwendung nicht-sensibler Daten](paragraf-008.md)
-- [§ 9.](paragraf-009.md)
+- [§ 9. · Schutzwürdige Geheimhaltungsinteressen bei Verwendung sensibler Daten](paragraf-009.md)
 - [§ 10. · Zulässigkeit der Überlassung von Daten zur Erbringung von Dienstleistungen](paragraf-010.md)
 - [§ 11. · Pflichten des Dienstleisters](paragraf-011.md)
 - [§ 12. · Genehmigungsfreie Übermittlung und Überlassung von Daten in das Ausland](paragraf-012.md)
@@ -50,6 +50,7 @@
 - [§ 46. · Wissenschaftliche Forschung und Statistik](paragraf-046.md)
 - [§ 47.](paragraf-047.md)
 - [§ 48. · Publizistische Tätigkeit](paragraf-048.md)
+- [§ 48a. · Verwendung von Daten im Katastrophenfall](paragraf-048a.md)
 - [§ 49. · 9. Abschnitt Besondere Verwendungsarten von Daten Automatisierte Einzelentscheidungen](paragraf-049.md)
 - [§ 50. · Informationsverbundsysteme](paragraf-050.md)
 - [§ 51. · 10. Abschnitt Strafbestimmungen Datenverwendung in Gewinn- oder Schädigungsabsicht](paragraf-051.md)

@@ -1,157 +1,279 @@
-## Inhaltsverzeichnis
+Inhaltsverzeichnis Artikel 1 (Verfassungsbestimmung)
 
-Artikel 1 (Verfassungsbestimmung)
+§ 1
 
-§ 1 Grundrecht auf Datenschutz
+Grundrecht auf Datenschutz
 
-§ 2 Zuständigkeit
+§ 2
 
-§ 3 Räumlicher Anwendungsbereich
+Zuständigkeit
 
-Artikel 2
+§ 3
 
-1. Abschnitt: Allgemeines
+Räumlicher Anwendungsbereich
 
-§ 4 Definitionen
+Artikel 2 1. Abschnitt: Allgemeines
 
-§ 5 Öffentlicher und privater Bereich
+§ 4
+
+Definitionen
+
+§ 5
+
+Öffentlicher und privater Bereich
 
 2. Abschnitt: Verwendung von Daten
 
-§ 6 Grundsätze
+§ 6
 
-§ 7 Zulässigkeit der Verwendung von Daten
+Grundsätze
 
-§ 8 Schutzwürdige Geheimhaltungsinteressen bei Verwendung nicht-sensibler Daten
+§ 7
 
-§ 9 Schutzwürdige Geheimhaltungsinteressen bei Verwendung sensibler Daten
+Zulässigkeit der Verwendung von Daten
 
-§ 10 Zulässigkeit der Überlassung von Daten zur Erbringung von Dienstleistungen
+§ 8
 
-§ 11 Pflichten des Dienstleisters
+Schutzwürdige Geheimhaltungsinteressen bei Verwendung nicht-sensibler Daten
 
-§ 12 Genehmigungsfreie Übermittlung und Überlassung von Daten in das Ausland
+§ 9
 
-§ 13 Genehmigungspflichtige Übermittlung und Überlassung von Daten ins Ausland
+Schutzwürdige Geheimhaltungsinteressen bei Verwendung sensibler Daten
+
+§ 10
+
+Zulässigkeit der Überlassung von Daten zur Erbringung von Dienstleistungen
+
+§ 11
+
+Pflichten des Dienstleisters
+
+§ 12
+
+Genehmigungsfreie Übermittlung und Überlassung von Daten in das Ausland
+
+§ 13
+
+Genehmigungspflichtige Übermittlung und Überlassung von Daten ins Ausland
 
 3. Abschnitt: Datensicherheit
 
-§ 14 Datensicherheitsmaßnahmen
+§ 14
 
-§ 15 Datengeheimnis
+Datensicherheitsmaßnahmen
+
+§ 15
+
+Datengeheimnis
 
 4. Abschnitt: Publizität der Datenverarbeitungen
 
-§ 16 Datenverarbeitungsregister
+§ 16
 
-§ 17 Meldepflicht des Auftraggebers
+Datenverarbeitungsregister
 
-§ 18 Aufnahme der Verarbeitung
+§ 17
 
-§ 19 Notwendiger Inhalt der Meldung
+Meldepflicht des Auftraggebers
 
-§ 20 Prüfungs- und Verbesserungsverfahren
+§ 18
 
-§ 21 Registrierung
+Aufnahme der Verarbeitung
 
-§ 22 Richtigstellung des Registers
+§ 19
 
-§ 23 Pflicht zur Offenlegung nichtmeldepflichtiger Datenanwendungen
+Notwendiger Inhalt der Meldung
 
-§ 24 Informationspflicht des Auftraggebers
+§ 20
 
-§ 25 Pflicht zur Offenlegung der Identität des Auftraggebers
+Prüfungs- und Verbesserungsverfahren
+
+§ 21
+
+Registrierung
+
+§ 22
+
+Richtigstellung des Registers
+
+§ 23
+
+Pflicht zur Offenlegung nichtmeldepflichtiger Datenanwendungen
+
+§ 24
+
+Informationspflicht des Auftraggebers
+
+§ 25
+
+Pflicht zur Offenlegung der Identität des Auftraggebers
 
 5. Abschnitt: Die Rechte des Betroffenen
 
-§ 26 Auskunftsrecht
+§ 26
 
-§ 27 Recht auf Richtigstellung oder Löschung
+Auskunftsrecht
 
-§ 28 Widerspruchsrecht
+§ 27
 
-§ 29 Die Rechte des Betroffenen bei Verwendung nur indirekt personenbezogener Daten
+Recht auf Richtigstellung oder Löschung
+
+§ 28
+
+Widerspruchsrecht
+
+§ 29
+
+Die Rechte des Betroffenen bei Verwendung nur indirekt personenbezogener Daten
 
 6. Abschnitt: Rechtsschutz
 
-§ 30 Kontrollbefugnisse der Datenschutzkommission
+§ 30
 
-§ 31 Beschwerde an die Datenschutzkommission
+Kontrollbefugnisse der Datenschutzkommission
 
-§ 32 Anrufung der Gerichte
+§ 31
 
-§ 33 Schadenersatz
+Beschwerde an die Datenschutzkommission
 
-§ 34 Gemeinsame Bestimmungen
+§ 32
+
+Anrufung der Gerichte
+
+§ 33
+
+Schadenersatz
+
+§ 34
+
+Gemeinsame Bestimmungen
 
 7. Abschnitt: Kontrollorgane
 
-§ 35 Datenschutzkommission und Datenschutzrat
+§ 35
 
-§ 36 Zusammensetzung der Datenschutzkommission
+Datenschutzkommission und Datenschutzrat
 
-§ 37 Weisungsfreiheit der Datenschutzkommission
+§ 36
 
-§ 38 Organisation und Geschäftsführung der Datenschutzkommission
+Zusammensetzung der Datenschutzkommission
 
-§ 39 Beschlüsse der Datenschutzkommission
+§ 37
 
-§ 40 Wirkung von Bescheiden der Datenschutzkommission und des geschäftsführenden Mitglieds
+Weisungsfreiheit der Datenschutzkommission
 
-§ 41 Einrichtung und Aufgaben des Datenschutzrates
+§ 38
 
-§ 42 Zusammensetzung des Datenschutzrates
+Organisation und Geschäftsführung der Datenschutzkommission
 
-§ 43 Vorsitz und Geschäftsführung des Datenschutzrates
+§ 39
 
-§ 44 Sitzungen und Beschlußfassung des Datenschutzrates
+Beschlüsse der Datenschutzkommission
+
+§ 40
+
+Wirkung von Bescheiden der Datenschutzkommission und des geschäftsführenden Mitglieds
+
+§ 41
+
+Einrichtung und Aufgaben des Datenschutzrates
+
+§ 42
+
+Zusammensetzung des Datenschutzrates
+
+§ 43
+
+Vorsitz und Geschäftsführung des Datenschutzrates
+
+§ 44
+
+Sitzungen und Beschlußfassung des Datenschutzrates
 
 8. Abschnitt: Besondere Verwendungszwecke von Daten
 
-§ 45 Private Zwecke
+§ 45
 
-§ 46 Wissenschaftliche Forschung und Statistik
+Private Zwecke
 
-§ 47 Zurverfügungstellung von Adressen zur Benachrichtigung und
+§ 46
 
-Befragung von Betroffenen
+Wissenschaftliche Forschung und Statistik
 
-§ 48 Publizistische Tätigkeit
+§ 47
+
+Zurverfügungstellung von Adressen zur Benachrichtigung und Befragung von Betroffenen
+
+§ 48
+
+Publizistische Tätigkeit
 
 9. Abschnitt: Besondere Verwendungsarten von Daten
 
-§ 49 Automatisierte Einzelentscheidungen
+§ 49
 
-§ 50 Informationsverbundsysteme
+Automatisierte Einzelentscheidungen
+
+§ 50
+
+Informationsverbundsysteme
 
 10. Abschnitt: Strafbestimmungen
 
-§ 51 Datenverwendung in Gewinn- oder Schädigungsabsicht
+§ 51
 
-§ 52 Verwaltungsstrafbestimmung
+Datenverwendung in Gewinn- oder Schädigungsabsicht
+
+§ 52
+
+Verwaltungsstrafbestimmung
 
 11. Abschnitt: Übergangs- und Schlußbestimmungen
 
-§ 53 Befreiung von Gebühren, Verwaltungsabgaben und vom Kostenersatz
+§ 53
 
-§ 54 Mitteilungen an die anderen Mitgliedstaaten der Europäischen Union und an die Europäische Kommission
+Befreiung von Gebühren, Verwaltungsabgaben und vom Kostenersatz
 
-§ 55 Feststellungen der Europäischen Kommission
+§ 54
 
-§ 56 Verwaltungsangelegenheiten gemäß Art. 30 B-VG
+Mitteilungen an die anderen Mitgliedstaaten der Europäischen Union und an die Europäische Kommission
 
-§ 57 Sprachliche Gleichbehandlung
+§ 55
 
-§ 58 Manuelle Dateien
+Feststellungen der Europäischen Kommission
 
-§ 59 Umsetzungshinweis
+§ 56
 
-§ 60 Inkrafttreten
+Verwaltungsangelegenheiten gemäß Art. 30 B-VG
 
-§ 61 Übergangsbestimmungen
+§ 57
 
-§ 62 Verordnungserlassung
+Sprachliche Gleichbehandlung
 
-§ 63 Verweisungen
+§ 58
 
-§ 64 Vollziehung
+Manuelle Dateien
+
+§ 59
+
+Umsetzungshinweis
+
+§ 60
+
+Inkrafttreten
+
+§ 61
+
+Übergangsbestimmungen
+
+§ 62
+
+Verordnungserlassung
+
+§ 63
+
+Verweisungen
+
+§ 64
+
+Vollziehung
