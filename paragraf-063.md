@@ -1,0 +1,3 @@
+## § 63. · Verweisungen
+
+Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
