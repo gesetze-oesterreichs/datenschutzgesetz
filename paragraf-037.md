@@ -1,4 +1,4 @@
-## § 37. · Weisungsfreiheit der Datenschutzkommission (Verfassungsbestimmung)
+## § 37. · Weisungsfreiheit der Datenschutzkommission
 
 (1) Die Mitglieder der Datenschutzkommission sind in Ausübung ihres Amtes unabhängig und an keine Weisungen gebunden.
 

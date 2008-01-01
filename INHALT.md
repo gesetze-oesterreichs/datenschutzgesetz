@@ -38,7 +38,7 @@
 - [§ 34. · Gemeinsame Bestimmungen](paragraf-034.md)
 - [§ 35. · 7. Abschnitt Kontrollorgane Datenschutzkommission und Datenschutzrat](paragraf-035.md)
 - [§ 36. · Zusammensetzung der Datenschutzkommission](paragraf-036.md)
-- [§ 37. · Weisungsfreiheit der Datenschutzkommission (Verfassungsbestimmung)](paragraf-037.md)
+- [§ 37. · Weisungsfreiheit der Datenschutzkommission](paragraf-037.md)
 - [§ 38. · Organisation und Geschäftsführung der Datenschutzkommission](paragraf-038.md)
 - [§ 39. · Beschlüsse der Datenschutzkommission](paragraf-039.md)
 - [§ 40. · Wirkung von Bescheiden der Datenschutzkommission und des geschäftsführenden Mitglieds](paragraf-040.md)
