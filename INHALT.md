@@ -67,3 +67,4 @@
 - [§ 62. · Verordnungserlassung](paragraf-062.md)
 - [§ 63. · Verweisungen](paragraf-063.md)
 - [§ 64. · Vollziehung](paragraf-064.md)
+- [Artikel 79 Inkrafttreten und Übergangsbestimmungen](art-079.md)
