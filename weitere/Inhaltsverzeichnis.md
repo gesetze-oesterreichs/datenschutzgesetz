@@ -4,10 +4,6 @@ Inhaltsverzeichnis Artikel 1 (Verfassungsbestimmung)
 
 Grundrecht auf Datenschutz
 
-§ 2
-
-Zuständigkeit
-
 § 3
 
 Räumlicher Anwendungsbereich
@@ -94,7 +90,11 @@ Registrierung
 
 § 22
 
-Richtigstellung des Registers
+Richtigstellung des Registers und Rechtsnachfolge
+
+§ 22a
+
+Verfahren zur Überprüfung der Erfüllung der Meldepflicht
 
 § 23
 
@@ -135,6 +135,10 @@ Kontrollbefugnisse der Datenschutzkommission
 § 31
 
 Beschwerde an die Datenschutzkommission
+
+§ 31a
+
+Begleitende Maßnahmen im Beschwerdeverfahren
 
 § 32
 
@@ -217,6 +221,28 @@ Automatisierte Einzelentscheidungen
 § 50
 
 Informationsverbundsysteme
+
+9a. Abschnitt: Videoüberwachung
+
+§ 50a
+
+Allgemeines
+
+§ 50b
+
+Besondere Protokollierungs- und Löschungspflicht
+
+§ 50c
+
+Meldepflicht und Registrierungsverfahren
+
+§ 50d
+
+Information durch Kennzeichnung
+
+§ 50e
+
+Auskunftsrecht
 
 10. Abschnitt: Strafbestimmungen
 
