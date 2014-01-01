@@ -4,6 +4,10 @@ Inhaltsverzeichnis Artikel 1 (Verfassungsbestimmung)
 
 Grundrecht auf Datenschutz
 
+§ 2
+
+Zuständigkeit
+
 § 3
 
 Räumlicher Anwendungsbereich
@@ -130,11 +134,11 @@ Die Rechte des Betroffenen bei Verwendung nur indirekt personenbezogener Daten
 
 § 30
 
-Kontrollbefugnisse der Datenschutzkommission
+Kontrollbefugnisse der Datenschutzbehörde
 
 § 31
 
-Beschwerde an die Datenschutzkommission
+Beschwerde an die Datenschutzbehörde
 
 § 31a
 
@@ -156,27 +160,27 @@ Gemeinsame Bestimmungen
 
 § 35
 
-Datenschutzkommission und Datenschutzrat
+Datenschutzbehörde und Datenschutzrat
 
 § 36
 
-Zusammensetzung der Datenschutzkommission
+Einrichtung der Datenschutzbehörde
 
 § 37
 
-Weisungsfreiheit der Datenschutzkommission
+Organisation und Unabhängigkeit der Datenschutzbehörde
 
 § 38
 
-Organisation und Geschäftsführung der Datenschutzkommission
+Bescheide der Datenschutzbehörde
 
 § 39
 
-Beschlüsse der Datenschutzkommission
+Verfahren vor dem Bundesverwaltungsgericht
 
 § 40
 
-Wirkung von Bescheiden der Datenschutzkommission und des geschäftsführenden Mitglieds
+Revision beim Verwaltungsgerichtshof
 
 § 41
 
