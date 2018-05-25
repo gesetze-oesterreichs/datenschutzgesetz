@@ -1,4 +1,8 @@
-Inhaltsverzeichnis Artikel 1 (Verfassungsbestimmung)
+## Inhaltsverzeichnis
+
+Artikel 1
+
+(Verfassungsbestimmung)
 
 § 1
 
@@ -12,298 +16,338 @@ Zuständigkeit
 
 Räumlicher Anwendungsbereich
 
-Artikel 2 1. Abschnitt: Allgemeines
+Artikel 2
 
-§ 4
+1. Hauptstück
 
-Definitionen
+Durchführung der Datenschutz-Grundverordnung und ergänzende Regelungen
 
-§ 5
+1. Abschnitt
 
-Öffentlicher und privater Bereich
+Allgemeine Bestimmungen
 
-2. Abschnitt: Verwendung von Daten
+§ 4.
 
-§ 6
+Anwendungsbereich und Durchführungsbestimmung
 
-Grundsätze
+§ 5.
 
-§ 7
+Datenschutzbeauftragter
 
-Zulässigkeit der Verwendung von Daten
-
-§ 8
-
-Schutzwürdige Geheimhaltungsinteressen bei Verwendung nicht-sensibler Daten
-
-§ 9
-
-Schutzwürdige Geheimhaltungsinteressen bei Verwendung sensibler Daten
-
-§ 10
-
-Zulässigkeit der Überlassung von Daten zur Erbringung von Dienstleistungen
-
-§ 11
-
-Pflichten des Dienstleisters
-
-§ 12
-
-Genehmigungsfreie Übermittlung und Überlassung von Daten in das Ausland
-
-§ 13
-
-Genehmigungspflichtige Übermittlung und Überlassung von Daten ins Ausland
-
-3. Abschnitt: Datensicherheit
-
-§ 14
-
-Datensicherheitsmaßnahmen
-
-§ 15
+§ 6.
 
 Datengeheimnis
 
-4. Abschnitt: Publizität der Datenverarbeitungen
+2. Abschnitt
 
-§ 16
+Datenverarbeitungen zu spezifischen Zwecken
 
-Datenverarbeitungsregister
+§ 7.
 
-§ 17
+Verarbeitung für im öffentlichen Interesse liegende Archivzwecke, wissenschaftliche oder historische Forschungszwecke oder statistische Zwecke
 
-Meldepflicht des Auftraggebers
+§ 8.
 
-§ 18
+Zurverfügungstellung von Adressen zur Benachrichtigung und Befragung von betroffenen Personen
 
-Aufnahme der Verarbeitung
+§ 9.
 
-§ 19
+Freiheit der Meinungsäußerung und Informationsfreiheit
 
-Notwendiger Inhalt der Meldung
+§ 10.
 
-§ 20
+Verarbeitung personenbezogener Daten im Katastrophenfall
 
-Prüfungs- und Verbesserungsverfahren
+§ 11.
 
-§ 21
+Verwarnung durch die Datenschutzbehörde
 
-Registrierung
+3. Abschnitt
 
-§ 22
+Bildverarbeitung
 
-Richtigstellung des Registers und Rechtsnachfolge
+§ 12.
 
-§ 22a
+Zulässigkeit der Bildaufnahme
 
-Verfahren zur Überprüfung der Erfüllung der Meldepflicht
+§ 13.
 
-§ 23
+Besondere Datensicherheitsmaßnahmen und Kennzeichnung
 
-Pflicht zur Offenlegung nichtmeldepflichtiger Datenanwendungen
+2. Hauptstück
 
-§ 24
+Organe
 
-Informationspflicht des Auftraggebers
+1. Abschnitt
 
-§ 25
+Datenschutzrat
 
-Pflicht zur Offenlegung der Identität des Auftraggebers
+§ 14.
 
-5. Abschnitt: Die Rechte des Betroffenen
+Einrichtung und Aufgaben
 
-§ 26
+§ 15.
 
-Auskunftsrecht
+Zusammensetzung
 
-§ 27
+§ 16.
 
-Recht auf Richtigstellung oder Löschung
+Vorsitz und Geschäftsführung
 
-§ 28
+§ 17.
 
-Widerspruchsrecht
+Sitzungen und Beschlussfassung
 
-§ 29
+2. Abschnitt
 
-Die Rechte des Betroffenen bei Verwendung nur indirekt personenbezogener Daten
+Datenschutzbehörde
 
-6. Abschnitt: Rechtsschutz
+§ 18.
 
-§ 30
+Einrichtung
 
-Kontrollbefugnisse der Datenschutzbehörde
+§ 19.
 
-§ 31
+Unabhängigkeit
+
+§ 20.
+
+Leiter der Datenschutzbehörde
+
+§ 21.
+
+Aufgaben
+
+§ 22.
+
+Befugnisse
+
+§ 23.
+
+Tätigkeitsbericht und Veröffentlichung von Entscheidungen
+
+3. Abschnitt
+
+Rechtsbehelfe, Haftung und Sanktionen
+
+§ 24.
 
 Beschwerde an die Datenschutzbehörde
 
-§ 31a
+§ 25.
 
 Begleitende Maßnahmen im Beschwerdeverfahren
 
-§ 32
+§ 26.
 
-Anrufung der Gerichte
+Verantwortliche des öffentlichen und des privaten Bereichs
 
-§ 33
+§ 27.
 
-Schadenersatz
+Beschwerde an das Bundesverwaltungsgericht
 
-§ 34
+§ 28.
 
-Gemeinsame Bestimmungen
+Vertretung von betroffenen Personen
 
-7. Abschnitt: Kontrollorgane
+§ 29.
 
-§ 35
+Haftung und Recht auf Schadenersatz
 
-Datenschutzbehörde und Datenschutzrat
+§ 30.
 
-§ 36
+Allgemeine Bedingungen für die Verhängung von Geldbußen
 
-Einrichtung der Datenschutzbehörde
+4. Abschnitt
 
-§ 37
+Aufsichtsbehörde nach der Richtlinie (EU) 2016/680
 
-Organisation und Unabhängigkeit der Datenschutzbehörde
+§ 31.
 
-§ 38
+Datenschutzbehörde
 
-Bescheide der Datenschutzbehörde
+§ 32.
 
-§ 39
+Aufgaben der Datenschutzbehörde
 
-Verfahren vor dem Bundesverwaltungsgericht
+§ 33.
 
-§ 40
+Befugnisse der Datenschutzbehörde
 
-Revision beim Verwaltungsgerichtshof
+§ 34.
 
-§ 41
+Allgemeine Bestimmungen
 
-Einrichtung und Aufgaben des Datenschutzrates
+5. Abschnitt
 
-§ 42
+Besondere Befugnisse der Datenschutzbehörde
 
-Zusammensetzung des Datenschutzrates
+§ 35.
 
-§ 43
+3. Hauptstück
 
-Vorsitz und Geschäftsführung des Datenschutzrates
+Verarbeitung personenbezogener Daten für Zwecke der Sicherheitspolizei einschließlich des polizeilichen Staatsschutzes, des militärischen Eigenschutzes, der Aufklärung und Verfolgung von Straftaten, der Strafvollstreckung und des Maßnahmenvollzugs
 
-§ 44
+1. Abschnitt
 
-Sitzungen und Beschlußfassung des Datenschutzrates
+Allgemeine Bestimmungen
 
-8. Abschnitt: Besondere Verwendungszwecke von Daten
+§ 36.
 
-§ 45
+Anwendungsbereich und Begriffsbestimmungen
 
-Private Zwecke
+§ 37.
 
-§ 46
+Grundsätze für die Datenverarbeitung, Kategorisierung und Datenqualität
 
-Wissenschaftliche Forschung und Statistik
+§ 38.
 
-§ 47
+Rechtmäßigkeit der Verarbeitung
 
-Zurverfügungstellung von Adressen zur Benachrichtigung und Befragung von Betroffenen
+§ 39.
 
-§ 48
+Verarbeitung besonderer Kategorien personenbezogener Daten
 
-Publizistische Tätigkeit
+§ 40.
 
-9. Abschnitt: Besondere Verwendungsarten von Daten
+Verarbeitung für andere Zwecke und Übermittlung
 
-§ 49
+§ 41.
 
-Automatisierte Einzelentscheidungen
+Automatisierte Entscheidungsfindung im Einzelfall
 
-§ 50
+2. Abschnitt
 
-Informationsverbundsysteme
+Rechte der betroffenen Person
 
-9a. Abschnitt: Videoüberwachung
+§ 42.
 
-§ 50a
+Grundsätze
 
-Allgemeines
+§ 43.
 
-§ 50b
+Information der betroffenen Person
 
-Besondere Protokollierungs- und Löschungspflicht
+§ 44.
 
-§ 50c
+Auskunftsrecht der betroffenen Person
 
-Meldepflicht und Registrierungsverfahren
+§ 45.
 
-§ 50d
+Recht auf Berichtigung oder Löschung personenbezogener Daten und auf Einschränkung der Verarbeitung
 
-Information durch Kennzeichnung
+3. Abschnitt
 
-§ 50e
+Verantwortlicher und Auftragsverarbeiter
 
-Auskunftsrecht
+§ 46.
 
-10. Abschnitt: Strafbestimmungen
+Pflichten des Verantwortlichen
 
-§ 51
+§ 47.
 
-Datenverwendung in Gewinn- oder Schädigungsabsicht
+Gemeinsam Verantwortliche
 
-§ 52
+§ 48.
 
-Verwaltungsstrafbestimmung
+Auftragsverarbeiter und Aufsicht über die Verarbeitung
 
-11. Abschnitt: Übergangs- und Schlußbestimmungen
+§ 49.
 
-§ 53
+Verzeichnis von Verarbeitungstätigkeiten
 
-Befreiung von Gebühren, Verwaltungsabgaben und vom Kostenersatz
+§ 50.
 
-§ 54
+Protokollierung
 
-Mitteilungen an die anderen Mitgliedstaaten der Europäischen Union und an die Europäische Kommission
+§ 51.
 
-§ 55
+Zusammenarbeit mit der Datenschutzbehörde
 
-Feststellungen der Europäischen Kommission
+§ 52.
 
-§ 56
+Datenschutz-Folgenabschätzung
 
-Verwaltungsangelegenheiten gemäß Art. 30 B-VG
+§ 53.
 
-§ 57
+Vorherige Konsultation der Datenschutzbehörde
 
-Sprachliche Gleichbehandlung
+§ 54.
 
-§ 58
+Datensicherheitsmaßnahmen
 
-Manuelle Dateien
+§ 55.
 
-§ 59
+Meldung von Verletzungen an die Datenschutzbehörde
 
-Umsetzungshinweis
+§ 56.
 
-§ 60
+Benachrichtigung der betroffenen Person von Verletzungen
+
+§ 57.
+
+Benennung, Stellung und Aufgaben des Datenschutzbeauftragten
+
+4. Abschnitt
+
+Übermittlung personenbezogener Daten an Drittländer oder internationale Organisationen
+
+§ 58.
+
+Allgemeine Grundsätze für die Übermittlung personenbezogener Daten
+
+§ 59.
+
+Datenübermittlung an Drittländer oder internationale Organisationen
+
+§ 60.
 
 Inkrafttreten
 
-§ 61
+§ 61.
 
 Übergangsbestimmungen
 
-§ 62
+4. Hauptstück
 
-Verordnungserlassung
+Besondere Strafbestimmungen
 
-§ 63
+§ 62.
+
+Verwaltungsstrafbestimmung
+
+§ 63.
+
+Datenverarbeitung in Gewinn- oder Schädigungsabsicht
+
+5. Hauptstück
+
+Schlussbestimmungen
+
+§ 64.
+
+Durchführung und Umsetzung von Rechtsakten der EU
+
+§ 65.
+
+Sprachliche Gleichbehandlung
+
+§ 66.
+
+Erlassung von Verordnungen
+
+§ 67.
 
 Verweisungen
 
-§ 64
+§ 68.
 
 Vollziehung
+
+§ 69.
+
+Übergangsbestimmungen
+
+§ 70.
+
+Inkrafttreten
