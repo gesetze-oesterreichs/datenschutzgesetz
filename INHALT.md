@@ -61,8 +61,6 @@
 - [§ 57. · Benennung, Stellung und Aufgaben des Datenschutzbeauftragten](paragraf-057.md)
 - [§ 58](paragraf-058.md)
 - [§ 59. · Datenübermittlung an Drittländer oder internationale Organisationen](paragraf-059.md)
-- [§ 60](paragraf-060.md)
-- [§ 61. · Übergangsbestimmungen](paragraf-061.md)
 - [§ 62. · 4. Hauptstück Besondere Strafbestimmungen Verwaltungsstrafbestimmung](paragraf-062.md)
 - [§ 63. · Datenverarbeitung in Gewinn- oder Schädigungsabsicht](paragraf-063.md)
 - [§ 64. · 5. Hauptstück Schlussbestimmungen Durchführung und Umsetzung von Rechtsakten der EU](paragraf-064.md)

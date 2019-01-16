@@ -300,14 +300,6 @@ Allgemeine Grundsätze für die Übermittlung personenbezogener Daten
 
 Datenübermittlung an Drittländer oder internationale Organisationen
 
-§ 60.
-
-Inkrafttreten
-
-§ 61.
-
-Übergangsbestimmungen
-
 4. Hauptstück
 
 Besondere Strafbestimmungen
