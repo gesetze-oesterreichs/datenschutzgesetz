@@ -3,8 +3,6 @@
 - [Überschrift](weitere/Überschrift.md)
 - [Inhaltsverzeichnis](weitere/Inhaltsverzeichnis.md)
 - [§ 1. · Artikel 1 (Verfassungsbestimmung) Grundrecht auf Datenschutz](paragraf-001.md)
-- [§ 2. · Zuständigkeit](paragraf-002.md)
-- [§ 3. · Räumlicher Anwendungsbereich](paragraf-003.md)
 - [§ 4](paragraf-004.md)
 - [§ 5. · Datenschutzbeauftragter](paragraf-005.md)
 - [§ 6. · Datengeheimnis](paragraf-006.md)

@@ -8,14 +8,6 @@ Artikel 1
 
 Grundrecht auf Datenschutz
 
-§ 2
-
-Zuständigkeit
-
-§ 3
-
-Räumlicher Anwendungsbereich
-
 Artikel 2
 
 1. Hauptstück
