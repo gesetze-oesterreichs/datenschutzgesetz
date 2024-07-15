@@ -176,6 +176,54 @@ Besondere Befugnisse der Datenschutzbehörde
 
 § 35.
 
+6. Abschnitt
+
+Parlamentarisches Datenschutzkomitee
+
+§ 35a.
+
+Einrichtung
+
+§ 35b.
+
+Mitglieder
+
+§ 35c.
+
+Unabhängigkeit
+
+§ 35d.
+
+Vorsitz und Beschlussfassung
+
+§ 35e.
+
+Aufgaben, Befugnisse, Tätigkeitsbericht und Veröffentlichung von Entscheidungen
+
+§ 35f.
+
+Beschwerde an das Parlamentarische Datenschutzkomitee
+
+§ 35g.
+
+Parteistellung, Rechtsmittellegitimation und Geheimhaltungsverpflichtung
+
+§ 35h.
+
+Beschwerde an das Bundesverwaltungsgericht
+
+7. Abschnitt
+
+Vertretung im Europäischen Datenschutzausschuss, zentrale Anlaufstelle und Zusammenarbeit der Aufsichtsbehörden in Angelegenheiten der Europäischen Union
+
+§ 35i.
+
+Vertretung im Europäischen Datenschutzausschuss, zentrale Anlaufstelle
+
+§ 35j.
+
+Zusammenarbeit und Kohärenz
+
 3. Hauptstück
 
 Verarbeitung personenbezogener Daten für Zwecke der Sicherheitspolizei einschließlich des Verfassungsschutzes, des militärischen Eigenschutzes, der Aufklärung und Verfolgung von Straftaten, der Strafvollstreckung und des Maßnahmenvollzugs

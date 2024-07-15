@@ -1,0 +1,3 @@
+## § 35i. · 7. Abschnitt Vertretung im Europäischen Datenschutzausschuss, zentrale Anlaufstelle und Zusammenarbeit der Aufsichtsbehörden in Angelegenheiten der Europäischen Union Vertretung im Europäischen Datenschutzausschuss, zentrale Anlaufstelle
+
+Gemeinsamer Vertreter im Europäischen Datenschutzausschuss (Art. 68 DSGVO) und zentrale Anlaufstelle ist der Leiter der Datenschutzbehörde.
